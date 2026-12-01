@@ -1,5 +1,20 @@
+# Private keys and credentials
 *.pem
 *.key
+*.p12
+*.pfx
 .env
-__pycache__/
+.env.*
+
+# OS and editor artifacts
 .DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local build / temporary artifacts
+*.deb
+*.log
