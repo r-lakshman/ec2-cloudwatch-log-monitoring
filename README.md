@@ -60,6 +60,7 @@ A hands-on AWS Cloud & DevOps implementation demonstrating how to collect, forwa
 
 ```text
 ec2-cloudwatch-log-monitoring/
+├── .gitignore
 ├── README.md
 ├── docs/
 │   ├── manual_ec2_cloudwatch_guide.md       # Step-by-step manual setup & journalctl/tail inspection
